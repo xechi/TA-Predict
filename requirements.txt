@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+tensorflow
+tf-keras
+sentence-transformers
+emoji
+beautifulsoup4
+pandas
+scikit-learn
+newspaper3k
+readability-lxml
+lxml[html_clean]
+validators
